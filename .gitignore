@@ -1,0 +1,41 @@
+# data (rebuilt locally via collect_ljspeech.py; LJSpeech is not redistributed here)
+data/
+*.jsonl.zst
+
+# model checkpoints (hosted on the Hugging Face model repo, not in git)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# notebooks / editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# audio scratch / synthesis outputs (but DO allow curated space/examples - see below)
+out_*/
+synth/
+samples/
+*.flac
+*.mp3
+
+# misc large / local
+*.log
+*.tmp
+
+# ...but keep any curated demo wavs shipped with the Space
+!space/examples/
+!space/examples/*.wav

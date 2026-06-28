@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use HoLo-ToLk (TTS), please cite it as below."
+type: software
+title: "HoLo-ToLk (TTS): a tokenizer-free HSL text-to-speech feasibility model"
+authors:
+  - family-names: Woo
+    given-names: Jinhyun
+    email: ggunio5782@gmail.com
+version: 0.1.0
+date-released: 2026-06-29
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/Woojiggun/HoLo-ToLk-TTS"
+url: "https://huggingface.co/ggunio/HoLo-ToLk-TTS"
+keywords:
+  - text-to-speech
+  - tts
+  - byte-native
+  - tokenizer-free
+  - hsl
+  - autoregressive
+  - guided-attention
+  - hifi-gan
+  - pytorch
+# DOI: minted on the Zenodo release (TODO -- fill in after publishing).
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXXX"
+#     description: "Software concept DOI (all versions -- cite this for the code)"
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXXX"
+#     description: "Version DOI (v0.1.0)"
