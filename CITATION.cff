@@ -21,11 +21,11 @@ keywords:
   - guided-attention
   - hifi-gan
   - pytorch
-# DOI: minted on the Zenodo release (TODO -- fill in after publishing).
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXXX"
-#     description: "Software concept DOI (all versions -- cite this for the code)"
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXXX"
-#     description: "Version DOI (v0.1.0)"
+doi: 10.5281/zenodo.21007475
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21007475
+    description: "Software concept DOI (all versions -- cite this for the code)"
+  - type: doi
+    value: 10.5281/zenodo.21007476
+    description: "Version DOI (v0.1.0)"

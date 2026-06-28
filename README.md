@@ -1,8 +1,7 @@
 # HoLo-ToLk (TTS) — a tokenizer-free HSL text-to-speech feasibility model
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
-[![Software DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)](https://github.com/Woojiggun/HoLo-ToLk-TTS)
-<!-- Replace the DOI badge above with the Zenodo badge once the release is minted. -->
+[![Software DOI](https://zenodo.org/badge/1283222157.svg)](https://doi.org/10.5281/zenodo.21007475)
 
 > 🇰🇷 이 프로젝트는 개인 시간에 독립적으로 연구·공개한 오픈 연구 산출물입니다.
 > 🇬🇧 This is an independent, open research project — researched and released on personal time.
@@ -234,8 +233,7 @@ is non-commercial.
   author = {Jinhyun Woo},
   title  = {HoLo-ToLk (TTS): a tokenizer-free HSL text-to-speech feasibility model},
   year   = {2026},
+  doi    = {10.5281/zenodo.21007475},
   url    = {https://github.com/Woojiggun/HoLo-ToLk-TTS}
 }
 ```
-
-<!-- Add a `doi = {10.5281/zenodo.XXXXXXXX}` line to the BibTeX above once the Zenodo release is minted. -->

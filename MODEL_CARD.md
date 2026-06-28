@@ -131,6 +131,7 @@ and review.
   author = {Jinhyun Woo},
   title  = {HoLo-ToLk (TTS): a tokenizer-free HSL text-to-speech feasibility model},
   year   = {2026},
+  doi    = {10.5281/zenodo.21007475},
   url    = {https://github.com/Woojiggun/HoLo-ToLk-TTS}
 }
 ```
